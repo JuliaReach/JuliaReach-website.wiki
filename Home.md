@@ -19,6 +19,10 @@
 
 ### Saturday 27th
 
+Reviewed and merged a series of internal improvements in LazySets: revision and cleanup of the concrete polyhedra test suite [LazySets#1518](https://github.com/JuliaReach/LazySets.jl/pull/1518); ...
+
 ### Sunday 28th
+
+Continue with PR reviews: more efficient support vector of VPolytope ([LazySets#1530](https://github.com/JuliaReach/LazySets.jl/pull/1530)). We released LazySets v1.15.0. ...
 
 ### Monday 29th
