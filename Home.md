@@ -1,4 +1,4 @@
-# JuliaReach Days 1 - IST Austria (July 29-Aug 2, '19)
+# JuliaReach Days 1 - IST Austria (July 29-Aug 2, 2019)
 
 ## Location:
 
