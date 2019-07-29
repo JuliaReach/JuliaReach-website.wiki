@@ -1,4 +1,4 @@
-# JuliaReach Days 1 -- IST Austria, Viena (July 29 - Aug 2, 2019)
+# JuliaReach Days 1 -- IST Austria (July 29 - Aug 2, 2019)
 
 ## Themes
 
