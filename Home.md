@@ -8,7 +8,7 @@
 
 - zonotopes
 - polyhedral approximations
-- compositional methods in reachability computations
+- compositional methods for reachability computations and beyond
 
 ## Participants:
 
