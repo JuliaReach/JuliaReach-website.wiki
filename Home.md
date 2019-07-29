@@ -2,7 +2,7 @@
 
 ## Location:
 
-[Institute of Science and Technology, Austria](https://ist.ac.at/en/home/).
+[Institute of Science and Technology, Austria](https://ist.ac.at/en/home/). The time zone is GMT+2.
 
 ## Themes:
 
