@@ -1,6 +1,10 @@
-# JuliaReach Days 1 -- IST Austria (July 29-Aug 2, '19)
+# JuliaReach Days 1 - IST Austria (July 29-Aug 2, '19)
 
-## Themes
+## Location:
+
+[Institute of Science and Technology, Austria](https://ist.ac.at/en/home/).
+
+## Themes:
 
 - zonotopes
 - polyhedral approximations
@@ -11,7 +15,7 @@
 - [Marcelo Forets (Universidad de la República, Uruguay)](https://github.com/mforets).
 - [Christian Schilling (IST Austria)](https://github.com/mforets).
 
-## Proceedings
+## Proceedings:
 
 ### Saturday 27th
 
