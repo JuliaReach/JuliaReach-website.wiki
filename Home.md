@@ -13,7 +13,7 @@
 ## Participants:
 
 - [Marcelo Forets (Universidad de la República, Uruguay)](https://github.com/mforets).
-- [Christian Schilling (IST Austria)](https://github.com/mforets).
+- [Christian Schilling (IST Austria)](https://github.com/schillic).
 
 ## Proceedings:
 
