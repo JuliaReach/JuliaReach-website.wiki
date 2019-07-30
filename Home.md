@@ -59,14 +59,18 @@ PENDING REVIEWS:
 - new algorithm for zonotope convex hull: https://github.com/JuliaReach/LazySets.jl/pull/1397 
 - disambiguation of intersection: https://github.com/JuliaReach/LazySets.jl/pull/1354
 
-DONE (REVIEWED AND MERGED):
+The following PRs were reviewed and merged:
 
-- https://github.com/JuliaReach/LazySets.jl/pull/1534
+- Optional global tolerance setting: https://github.com/JuliaReach/LazySets.jl/pull/1510
+- Documentation improvements: https://github.com/JuliaReach/LazySets.jl/pull/1534, https://github.com/JuliaReach/LazySets.jl/pull/1541
 - https://github.com/JuliaReach/LazySets.jl/pull/1519
-- optional tolerance setting: https://github.com/JuliaReach/LazySets.jl/pull/1510
-- decomposed mRPI
-    - https://nbviewer.jupyter.org/github/mforets/escritoire/blob/master/reachability/mRPI.ipynb
-    - https://nbviewer.jupyter.org/github/mforets/escritoire/blob/master/reachability/mRPI_Decomposed.ipynb
+
+
+The notebooks that showcase different ways to compute the minimal robust positively invariant set of an affine discrete dynamical system were updated and uploaded, see [mRPI](https://nbviewer.jupyter.org/github/mforets/escritoire/blob/master/reachability/mRPI.ipynb) resp. [mRPI Decomposed]https://nbviewer.jupyter.org/github/mforets/escritoire/blob/master/reachability/mRPI_Decomposed.ipynb) for an approach that uses Cartesian decomposition. A prototype implementation and theoretical errors bounds are available in that notebook. 
+
+We discussed about adding a function to compute the Hausdorff distance (see https://github.com/JuliaReach/LazySets.jl/issues/1536) and we saw that in inclusion checks, the right-hand side cannot be an arbitrary lazy set and should be generalized (see https://github.com/JuliaReach/LazySets.jl/issues/1537). Related to this topic we  discussed about iterative refinement in arbitrary dimensions from Kamenev, Lotov, et al work. The asphercity plays the role of tightening the Hausdorff distance bound obtained by evaluating support functions; a strategy to compute has not been implemented yet (https://github.com/JuliaReach/LazySets.jl/issues/1540). However, it is not crucial to compute it to obtain an upper bound on the Hausdorff distance using support functions, since it is never greater than 1.
+
+### Wednesday 31st
 
 ## Any time
 
