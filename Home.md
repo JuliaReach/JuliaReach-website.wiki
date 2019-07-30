@@ -40,7 +40,7 @@ DONE (REVIEWED AND MERGED):
 
 TODO:
 
-- (mforets) finish and upload notebook with decomposed mRPI
+~~- (mforets) finish and upload notebook with decomposed mRPI~~
 - (schillic) custom template directions: https://github.com/JuliaReach/LazySets.jl/pull/1293
 - (mforets) concrete minkowski sum: https://github.com/JuliaReach/LazySets.jl/pull/1508/
 - (mforets) https://github.com/JuliaReach/LazySets.jl/issues/1509
@@ -60,3 +60,6 @@ DONE (REVIEWED AND MERGED):
 - https://github.com/JuliaReach/LazySets.jl/pull/1534
 - https://github.com/JuliaReach/LazySets.jl/pull/1519
 - optional tolerance setting: https://github.com/JuliaReach/LazySets.jl/pull/1510
+- decomposed mRPI
+    - https://nbviewer.jupyter.org/github/mforets/escritoire/blob/master/reachability/mRPI.ipynb
+    - https://nbviewer.jupyter.org/github/mforets/escritoire/blob/master/reachability/mRPI_Decomposed.ipynb
