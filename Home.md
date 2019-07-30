@@ -28,3 +28,9 @@ Continue with PR reviews in LazySets: more efficient support vector of VPolytope
 We released LazySets v1.15.0. ...
 
 ### Monday 29th
+
+- decomposition of mRPI
+
+### Tuesday 30th
+
+- https://github.com/JuliaReach/LazySets.jl/pull/1510
