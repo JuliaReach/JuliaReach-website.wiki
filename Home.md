@@ -46,6 +46,8 @@ TODO:
 - (mforets) https://github.com/JuliaReach/LazySets.jl/issues/1509
 - (mforets) https://github.com/JuliaReach/LazySets.jl/issues/1014
 - (discussion) Boundedness check for polyhedra using Stiemke's Theorem of alternatives https://github.com/JuliaReach/LazySets.jl/issues/1136
+- https://github.com/JuliaReach/LazySets.jl/issues/1328
+- https://github.com/JuliaReach/LazySets.jl/issues/969
 
 PENDING REVIEWS:
 
