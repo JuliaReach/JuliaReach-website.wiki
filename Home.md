@@ -68,6 +68,6 @@ DONE (REVIEWED AND MERGED):
     - https://nbviewer.jupyter.org/github/mforets/escritoire/blob/master/reachability/mRPI.ipynb
     - https://nbviewer.jupyter.org/github/mforets/escritoire/blob/master/reachability/mRPI_Decomposed.ipynb
 
-### Open
+## Any time
 
 - update and improve with examples Reachability docs (!!!) https://juliareach.github.io/Reachability.jl/latest/
