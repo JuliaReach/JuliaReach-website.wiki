@@ -45,7 +45,7 @@ TODO:
 - (mforets) concrete minkowski sum: https://github.com/JuliaReach/LazySets.jl/pull/1508/
 - (mforets) https://github.com/JuliaReach/LazySets.jl/issues/1509
 - (mforets) https://github.com/JuliaReach/LazySets.jl/issues/1014
-- (discussion) Boundedness check for polyhedra using Stiemke's Theorem of alternatives https://github.com/JuliaReach/LazySets.jl/issues/1136
+
 - https://github.com/JuliaReach/LazySets.jl/issues/1328
 - https://github.com/JuliaReach/LazySets.jl/issues/969
 - Hausdorff distance https://github.com/JuliaReach/LazySets.jl/issues/1536, https://github.com/JuliaReach/LazySets.jl/issues/1537
@@ -75,3 +75,4 @@ We discussed about adding a function to compute the Hausdorff distance (see http
 ## Other issues
 
 - update and improve with examples Reachability docs (!!!) https://juliareach.github.io/Reachability.jl/latest/
+- (discussion) Boundedness check for polyhedra using Stiemke's Theorem of alternatives https://github.com/JuliaReach/LazySets.jl/issues/1136
