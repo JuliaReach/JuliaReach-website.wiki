@@ -42,7 +42,7 @@ TODO:
 - (mforets) finish and upload notebook with decomposed mRPI
 - (schillic) custom template directions: https://github.com/JuliaReach/LazySets.jl/pull/1293
 - (mforets) concrete minkowski sum: https://github.com/JuliaReach/LazySets.jl/pull/1508/
-- (??) https://github.com/JuliaReach/LazySets.jl/pull/1354
+- (??) disambiguation of intersection: https://github.com/JuliaReach/LazySets.jl/pull/1354
 - (mforets) https://github.com/JuliaReach/LazySets.jl/issues/1509
 - (mforets) https://github.com/JuliaReach/LazySets.jl/issues/1014
 
