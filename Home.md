@@ -43,10 +43,7 @@ WORKING ON IT:
 ~~- (mforets) finish and upload notebook with decomposed mRPI~~
 - add lazy Minkowski difference type: https://github.com/JuliaReach/LazySets.jl/issues/1509
 - add Parallelotope type: https://github.com/JuliaReach/LazySets.jl/issues/1014
-
-- https://github.com/JuliaReach/LazySets.jl/issues/969
-- Hausdorff distance https://github.com/JuliaReach/LazySets.jl/issues/1536, https://github.com/JuliaReach/LazySets.jl/issues/1537
-- epsilon-close approximation in high dimensions
+- Hausdorff distance and iterative refinement in high dimensions: https://github.com/JuliaReach/LazySets.jl/issues/1536, https://github.com/JuliaReach/LazySets.jl/issues/1537 https://github.com/JuliaReach/LazySets.jl/issues/969
 
 PENDING REVIEWS:
 
