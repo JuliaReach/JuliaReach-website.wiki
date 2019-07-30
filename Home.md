@@ -31,11 +31,11 @@ We released LazySets v1.15.0. ...
 
 - decomposition of mRPI
 
+DONE (REVIEWED AND MERGED):
+
+- https://github.com/JuliaReach/LazySets.jl/pull/1521
+
 ### Tuesday 30th
-
-DONE:
-
-
 
 TODO:
 
@@ -49,3 +49,8 @@ PENDING REVIEWS:
 - https://github.com/JuliaReach/LazySets.jl/pull/1467
 - https://github.com/JuliaReach/LazySets.jl/pull/1466
 - https://github.com/JuliaReach/LazySets.jl/pull/1458
+
+DONE (REVIEWED AND MERGED):
+
+- https://github.com/JuliaReach/LazySets.jl/pull/1534
+- https://github.com/JuliaReach/LazySets.jl/pull/1519
