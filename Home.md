@@ -43,6 +43,8 @@ TODO:
 - custom template directions: https://github.com/JuliaReach/LazySets.jl/pull/1293
 - concrete minkowski sum: https://github.com/JuliaReach/LazySets.jl/pull/1508/
 - (discussion) https://github.com/JuliaReach/LazySets.jl/pull/1354
+- https://github.com/JuliaReach/LazySets.jl/issues/1509
+- https://github.com/JuliaReach/LazySets.jl/issues/1014
 
 PENDING REVIEWS:
 
