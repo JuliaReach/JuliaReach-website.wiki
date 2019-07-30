@@ -46,7 +46,6 @@ TODO:
 
 PENDING REVIEWS:
 
-- https://github.com/JuliaReach/LazySets.jl/pull/1510
 - https://github.com/JuliaReach/LazySets.jl/pull/1467
 - https://github.com/JuliaReach/LazySets.jl/pull/1466
 - https://github.com/JuliaReach/LazySets.jl/pull/1458
@@ -56,3 +55,4 @@ DONE (REVIEWED AND MERGED):
 
 - https://github.com/JuliaReach/LazySets.jl/pull/1534
 - https://github.com/JuliaReach/LazySets.jl/pull/1519
+- optional tolerance setting: https://github.com/JuliaReach/LazySets.jl/pull/1510
