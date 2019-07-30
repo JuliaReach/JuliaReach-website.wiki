@@ -33,4 +33,17 @@ We released LazySets v1.15.0. ...
 
 ### Tuesday 30th
 
+DONE:
+
 - https://github.com/JuliaReach/LazySets.jl/pull/1510
+
+TODO:
+
+- custom template directions: https://github.com/JuliaReach/LazySets.jl/pull/1293
+- concrete minkowski sum: https://github.com/JuliaReach/LazySets.jl/pull/1508/
+
+REVIEWS:
+
+- https://github.com/JuliaReach/LazySets.jl/pull/1467
+- https://github.com/JuliaReach/LazySets.jl/pull/1466
+- https://github.com/JuliaReach/LazySets.jl/pull/1458
