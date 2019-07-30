@@ -72,6 +72,6 @@ We discussed about adding a function to compute the Hausdorff distance (see http
 
 ### Wednesday 31st
 
-## Any time
+## Other issues
 
 - update and improve with examples Reachability docs (!!!) https://juliareach.github.io/Reachability.jl/latest/
