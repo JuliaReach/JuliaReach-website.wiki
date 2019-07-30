@@ -12,6 +12,7 @@
 
 ## Participants:
 
+- [Aadesh Deshmukh (Indian Institute of Information and Technology Trichy)](https://gitter.im/Aadesh) (virtual).
 - [Marcelo Forets (Universidad de la República, Uruguay)](https://github.com/mforets).
 - [Christian Schilling (IST Austria)](https://github.com/schillic).
 
