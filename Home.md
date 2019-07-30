@@ -39,12 +39,12 @@ DONE (REVIEWED AND MERGED):
 
 TODO:
 
-- (Marcelo) finish and upload notebook with decomposed mRPI
-- custom template directions: https://github.com/JuliaReach/LazySets.jl/pull/1293
-- concrete minkowski sum: https://github.com/JuliaReach/LazySets.jl/pull/1508/
-- (discussion) https://github.com/JuliaReach/LazySets.jl/pull/1354
-- https://github.com/JuliaReach/LazySets.jl/issues/1509
-- https://github.com/JuliaReach/LazySets.jl/issues/1014
+- (mforets) finish and upload notebook with decomposed mRPI
+- (schillic) custom template directions: https://github.com/JuliaReach/LazySets.jl/pull/1293
+- (mforets) concrete minkowski sum: https://github.com/JuliaReach/LazySets.jl/pull/1508/
+- (??) https://github.com/JuliaReach/LazySets.jl/pull/1354
+- (mforets) https://github.com/JuliaReach/LazySets.jl/issues/1509
+- (mforets) https://github.com/JuliaReach/LazySets.jl/issues/1014
 
 PENDING REVIEWS:
 
