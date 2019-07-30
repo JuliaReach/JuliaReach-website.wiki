@@ -39,6 +39,7 @@ DONE:
 
 TODO:
 
+- (Marcelo) finish and upload notebook with decomposed mRPI
 - custom template directions: https://github.com/JuliaReach/LazySets.jl/pull/1293
 - concrete minkowski sum: https://github.com/JuliaReach/LazySets.jl/pull/1508/
 
