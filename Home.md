@@ -42,6 +42,7 @@ TODO:
 - (Marcelo) finish and upload notebook with decomposed mRPI
 - custom template directions: https://github.com/JuliaReach/LazySets.jl/pull/1293
 - concrete minkowski sum: https://github.com/JuliaReach/LazySets.jl/pull/1508/
+- (discussion) https://github.com/JuliaReach/LazySets.jl/pull/1354
 
 PENDING REVIEWS:
 
@@ -49,6 +50,7 @@ PENDING REVIEWS:
 - https://github.com/JuliaReach/LazySets.jl/pull/1467
 - https://github.com/JuliaReach/LazySets.jl/pull/1466
 - https://github.com/JuliaReach/LazySets.jl/pull/1458
+- new algorithm for zonotope convex hull: https://github.com/JuliaReach/LazySets.jl/pull/1397 
 
 DONE (REVIEWED AND MERGED):
 
