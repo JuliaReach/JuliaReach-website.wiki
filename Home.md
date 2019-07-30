@@ -49,6 +49,7 @@ TODO:
 - https://github.com/JuliaReach/LazySets.jl/issues/1328
 - https://github.com/JuliaReach/LazySets.jl/issues/969
 - Hausdorff distance https://github.com/JuliaReach/LazySets.jl/issues/1536, https://github.com/JuliaReach/LazySets.jl/issues/1537
+- epsilon-close approximation in high dimensions
 
 PENDING REVIEWS:
 
@@ -66,3 +67,7 @@ DONE (REVIEWED AND MERGED):
 - decomposed mRPI
     - https://nbviewer.jupyter.org/github/mforets/escritoire/blob/master/reachability/mRPI.ipynb
     - https://nbviewer.jupyter.org/github/mforets/escritoire/blob/master/reachability/mRPI_Decomposed.ipynb
+
+### Open
+
+- update and improve with examples Reachability docs (!!!) https://juliareach.github.io/Reachability.jl/latest/
