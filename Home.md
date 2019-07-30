@@ -35,7 +35,7 @@ We released LazySets v1.15.0. ...
 
 DONE:
 
-- https://github.com/JuliaReach/LazySets.jl/pull/1510
+
 
 TODO:
 
@@ -43,8 +43,9 @@ TODO:
 - custom template directions: https://github.com/JuliaReach/LazySets.jl/pull/1293
 - concrete minkowski sum: https://github.com/JuliaReach/LazySets.jl/pull/1508/
 
-REVIEWS:
+PENDING REVIEWS:
 
+- https://github.com/JuliaReach/LazySets.jl/pull/1510
 - https://github.com/JuliaReach/LazySets.jl/pull/1467
 - https://github.com/JuliaReach/LazySets.jl/pull/1466
 - https://github.com/JuliaReach/LazySets.jl/pull/1458
