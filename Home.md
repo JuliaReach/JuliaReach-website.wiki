@@ -68,6 +68,8 @@ We discussed about adding a function to compute the Hausdorff distance (see http
 
 ### Wednesday 31st
 
+- lazy affine map: https://github.com/JuliaReach/LazySets.jl/pull/1360
+
 ## Other issues
 
 - Overapproximation of zonotope with polyhedron in constraint representation: https://github.com/JuliaReach/LazySets.jl/issues/1328
