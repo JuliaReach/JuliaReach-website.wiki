@@ -38,25 +38,26 @@ DONE (REVIEWED AND MERGED):
 
 ### Tuesday 30th
 
-WORKING ON IT:
-
-- (mforets) ~~finish and upload notebook with decomposed mRPI~~
-- add lazy Minkowski difference type: https://github.com/JuliaReach/LazySets.jl/issues/1509
-- add Parallelotope type: https://github.com/JuliaReach/LazySets.jl/issues/1014
-- Hausdorff distance and iterative refinement in high dimensions: https://github.com/JuliaReach/LazySets.jl/issues/1536, https://github.com/JuliaReach/LazySets.jl/issues/1537 https://github.com/JuliaReach/LazySets.jl/issues/969
-
 The following PRs were reviewed and merged:
 
 - Optional global tolerance setting: https://github.com/JuliaReach/LazySets.jl/pull/1510
 - Documentation improvements: https://github.com/JuliaReach/LazySets.jl/pull/1534, https://github.com/JuliaReach/LazySets.jl/pull/1541
 - Missing absorbing elements for some map types: https://github.com/JuliaReach/LazySets.jl/pull/1519
 
-The notebooks that showcase different ways to compute the minimal robust positively invariant set of an affine discrete dynamical system were updated and uploaded, see [mRPI](https://nbviewer.jupyter.org/github/mforets/escritoire/blob/master/reachability/mRPI.ipynb) resp. [mRPI Decomposed](https://nbviewer.jupyter.org/github/mforets/escritoire/blob/master/reachability/mRPI_Decomposed.ipynb) for an approach that uses Cartesian decomposition. A prototype implementation and theoretical errors bounds are available in that notebook. 
+We began to work on the following issues:
+
+- (mforets) ~~update and upload notebook with decomposed mRPI~~
+- Hausdorff distance and iterative refinement in high dimensions: https://github.com/JuliaReach/LazySets.jl/issues/1536, https://github.com/JuliaReach/LazySets.jl/issues/1537 https://github.com/JuliaReach/LazySets.jl/issues/969
+
+The notebooks:
+
+- [mRPI](https://nbviewer.jupyter.org/github/mforets/escritoire/blob/master/reachability/mRPI.ipynb)
+- [mRPI Decomposed](https://nbviewer.jupyter.org/github/mforets/escritoire/blob/master/reachability/mRPI_Decomposed.ipynb) (for an approach that uses Cartesian decomposition)
+showcase different ways to compute the minimal robust positively invariant set of an affine discrete dynamical system were updated and uploaded, using LazySets or a combination of LazySets and Polyhedra. A prototype implementation and theoretical errors bounds are included too.
 
 We discussed about adding a function to compute the Hausdorff distance (see https://github.com/JuliaReach/LazySets.jl/issues/1536) and we saw that in inclusion checks, the right-hand side cannot be an arbitrary lazy set and should be generalized (see https://github.com/JuliaReach/LazySets.jl/issues/1537). Related to this topic we  discussed about iterative refinement in arbitrary dimensions from Kamenev, Lotov, et al work. The asphercity plays the role of tightening the Hausdorff distance bound obtained by evaluating support functions; a strategy to compute has not been implemented yet (https://github.com/JuliaReach/LazySets.jl/issues/1540). However, it is not crucial to compute it to obtain an upper bound on the Hausdorff distance using support functions, since it is never greater than 1.
 
 ### Wednesday 31st
-
 
 PENDING REVIEW:
 
@@ -81,6 +82,8 @@ DISCUSSION:
 
 ## Other issues
 
+- add lazy Minkowski difference type: https://github.com/JuliaReach/LazySets.jl/issues/1509
+- add Parallelotope type: https://github.com/JuliaReach/LazySets.jl/issues/1014
 - disambiguation of intersection: https://github.com/JuliaReach/LazySets.jl/pull/1354
 - Overapproximation of zonotope with polyhedron in constraint representation: https://github.com/JuliaReach/LazySets.jl/issues/1328
 - update and improve with examples Reachability docs (!!!) https://juliareach.github.io/Reachability.jl/latest/
