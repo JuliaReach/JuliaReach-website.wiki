@@ -74,6 +74,10 @@ REVIEWED (NOT MERGED YET):
 
 REVIEWED AND MERGED:
 
+DISCUSSION:
+
+- NNets
+- Proba
 
 ## Other issues
 
