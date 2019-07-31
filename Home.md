@@ -61,8 +61,6 @@ We discussed about adding a function to compute the Hausdorff distance (see http
 
 PENDING REVIEW:
 
-
-- lazy affine map: https://github.com/JuliaReach/LazySets.jl/pull/1360
 - new algorithm for zonotope convex hull: https://github.com/JuliaReach/LazySets.jl/pull/1397 
 
 REVIEWED (NOT MERGED YET):
@@ -75,6 +73,7 @@ Working with the tests for `AffineMap` (https://github.com/JuliaReach/LazySets.j
 
 REVIEWED AND MERGED:
 
+- lazy affine map: https://github.com/JuliaReach/LazySets.jl/pull/1360
 - concrete minkowski sum: https://github.com/JuliaReach/LazySets.jl/pull/1508/
 - check for intersection of CartesianProductArray and high-dimensional Cartesian set: https://github.com/JuliaReach/LazySets.jl/pull/1458
 
