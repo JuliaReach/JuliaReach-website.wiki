@@ -45,22 +45,11 @@ WORKING ON IT:
 - add Parallelotope type: https://github.com/JuliaReach/LazySets.jl/issues/1014
 - Hausdorff distance and iterative refinement in high dimensions: https://github.com/JuliaReach/LazySets.jl/issues/1536, https://github.com/JuliaReach/LazySets.jl/issues/1537 https://github.com/JuliaReach/LazySets.jl/issues/969
 
-PENDING REVIEWS:
-
-- concrete minkowski sum: https://github.com/JuliaReach/LazySets.jl/pull/1508/
-- custom template directions: https://github.com/JuliaReach/LazySets.jl/pull/1293
-- https://github.com/JuliaReach/LazySets.jl/pull/1467
-- https://github.com/JuliaReach/LazySets.jl/pull/1466
-- https://github.com/JuliaReach/LazySets.jl/pull/1458
-- new algorithm for zonotope convex hull: https://github.com/JuliaReach/LazySets.jl/pull/1397 
-- disambiguation of intersection: https://github.com/JuliaReach/LazySets.jl/pull/1354
-
 The following PRs were reviewed and merged:
 
 - Optional global tolerance setting: https://github.com/JuliaReach/LazySets.jl/pull/1510
 - Documentation improvements: https://github.com/JuliaReach/LazySets.jl/pull/1534, https://github.com/JuliaReach/LazySets.jl/pull/1541
 - Missing absorbing elements for some map types: https://github.com/JuliaReach/LazySets.jl/pull/1519
-
 
 The notebooks that showcase different ways to compute the minimal robust positively invariant set of an affine discrete dynamical system were updated and uploaded, see [mRPI](https://nbviewer.jupyter.org/github/mforets/escritoire/blob/master/reachability/mRPI.ipynb) resp. [mRPI Decomposed]https://nbviewer.jupyter.org/github/mforets/escritoire/blob/master/reachability/mRPI_Decomposed.ipynb) for an approach that uses Cartesian decomposition. A prototype implementation and theoretical errors bounds are available in that notebook. 
 
@@ -68,10 +57,25 @@ We discussed about adding a function to compute the Hausdorff distance (see http
 
 ### Wednesday 31st
 
+DONE:
+
 - lazy affine map: https://github.com/JuliaReach/LazySets.jl/pull/1360
+
+PENDING REVIEW:
+
+- concrete minkowski sum: https://github.com/JuliaReach/LazySets.jl/pull/1508/
+- new algorithm for zonotope convex hull: https://github.com/JuliaReach/LazySets.jl/pull/1397 
+
+REVIEWED:
+
+- custom template directions: https://github.com/JuliaReach/LazySets.jl/pull/1293
+- faster vertices list implementation: https://github.com/JuliaReach/LazySets.jl/pull/1467
+- faster support vector/function for BallInf: https://github.com/JuliaReach/LazySets.jl/pull/1466
+- Check for intersection of CartesianProductArray and high-dimensional Cartesian set: https://github.com/JuliaReach/LazySets.jl/pull/1458
 
 ## Other issues
 
+- disambiguation of intersection: https://github.com/JuliaReach/LazySets.jl/pull/1354
 - Overapproximation of zonotope with polyhedron in constraint representation: https://github.com/JuliaReach/LazySets.jl/issues/1328
 - update and improve with examples Reachability docs (!!!) https://juliareach.github.io/Reachability.jl/latest/
 - (discussion) Boundedness check for polyhedra using Stiemke's Theorem of alternatives https://github.com/JuliaReach/LazySets.jl/issues/1136
