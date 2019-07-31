@@ -57,21 +57,23 @@ We discussed about adding a function to compute the Hausdorff distance (see http
 
 ### Wednesday 31st
 
-DONE:
-
-- lazy affine map: https://github.com/JuliaReach/LazySets.jl/pull/1360
 
 PENDING REVIEW:
 
+
+- lazy affine map: https://github.com/JuliaReach/LazySets.jl/pull/1360
 - concrete minkowski sum: https://github.com/JuliaReach/LazySets.jl/pull/1508/
 - new algorithm for zonotope convex hull: https://github.com/JuliaReach/LazySets.jl/pull/1397 
 
-REVIEWED:
+REVIEWED (NOT MERGED YET):
 
 - custom template directions: https://github.com/JuliaReach/LazySets.jl/pull/1293
 - faster vertices list implementation: https://github.com/JuliaReach/LazySets.jl/pull/1467
 - faster support vector/function for BallInf: https://github.com/JuliaReach/LazySets.jl/pull/1466
 - Check for intersection of CartesianProductArray and high-dimensional Cartesian set: https://github.com/JuliaReach/LazySets.jl/pull/1458
+
+REVIEWED AND MERGED:
+
 
 ## Other issues
 
