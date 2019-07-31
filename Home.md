@@ -63,7 +63,6 @@ PENDING REVIEW:
 
 
 - lazy affine map: https://github.com/JuliaReach/LazySets.jl/pull/1360
-- concrete minkowski sum: https://github.com/JuliaReach/LazySets.jl/pull/1508/
 - new algorithm for zonotope convex hull: https://github.com/JuliaReach/LazySets.jl/pull/1397 
 
 REVIEWED (NOT MERGED YET):
@@ -74,6 +73,8 @@ REVIEWED (NOT MERGED YET):
 - check for intersection of CartesianProductArray and high-dimensional Cartesian set: https://github.com/JuliaReach/LazySets.jl/pull/1458
 
 REVIEWED AND MERGED:
+
+- concrete minkowski sum: https://github.com/JuliaReach/LazySets.jl/pull/1508/
 
 DISCUSSION:
 
