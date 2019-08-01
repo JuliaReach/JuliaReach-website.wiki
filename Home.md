@@ -91,7 +91,7 @@ REVIEWED AND MERGED:
 
 - fixed repeated-constraint removal in HPolyhedron ([#1549](https://github.com/JuliaReach/LazySets.jl/pull/1549)).  
 - use _rtol in Approximations module ([#1554](https://github.com/JuliaReach/LazySets.jl/pull/1554))
-
+- small documentation fixes: https://github.com/JuliaReach/LazySets.jl/pull/1560
 
 DISCUSSION:
 
@@ -99,6 +99,10 @@ DISCUSSION:
 - refactoring of `Reachability`: outsource `reach` of "CPost" operators to new package `SetBasedRecurrences`
 
 ### Friday 2nd
+
+-
+-
+-
 
 ## Other issues
 
