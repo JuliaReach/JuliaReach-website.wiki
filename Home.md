@@ -83,6 +83,7 @@ DISCUSSION:
 - NNets
 - Proba
 
+### Wednesday 31st
 ## Other issues
 
 - add lazy Minkowski difference type: https://github.com/JuliaReach/LazySets.jl/issues/1509
