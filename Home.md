@@ -59,15 +59,10 @@ We discussed about adding a function to compute the Hausdorff distance (see http
 
 ### Wednesday 31st
 
-PENDING REVIEW:
-
-- new algorithm for zonotope convex hull: https://github.com/JuliaReach/LazySets.jl/pull/1397 
-
 REVIEWED (NOT MERGED YET):
 
 - custom template directions: https://github.com/JuliaReach/LazySets.jl/pull/1293
 - faster vertices list implementation: https://github.com/JuliaReach/LazySets.jl/pull/1467
-
 
 Working with the tests for `AffineMap` (https://github.com/JuliaReach/LazySets.jl/pull/1360) we hit what seems to be a bug in Julia, returning `unreachable reached`. A minimal failing example is https://github.com/JuliaReach/LazySets.jl/issues/1544.
 
@@ -78,12 +73,23 @@ REVIEWED AND MERGED:
 - concrete minkowski sum: https://github.com/JuliaReach/LazySets.jl/pull/1508/
 - check for intersection of CartesianProductArray and high-dimensional Cartesian set: https://github.com/JuliaReach/LazySets.jl/pull/1458
 
+- ...
+
 DISCUSSION:
 
 - NNets
-- Proba
 
 ### Thursday 1st
+
+PENDING REVIEW:
+
+- new algorithm for zonotope convex hull: https://github.com/JuliaReach/LazySets.jl/pull/1397 
+- . . . 
+
+DISCUSSION:
+
+- NNets
+- Prob.
 
 ### Friday 2nd
 
