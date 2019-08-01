@@ -58,11 +58,10 @@ We discussed about adding a function to compute the Hausdorff distance (see http
 
 ### Wednesday 31st
 
+PRs / REVIEWING:
+
 -  Working with the tests for `AffineMap` (https://github.com/JuliaReach/LazySets.jl/pull/1360) we hit what seems to be a bug in Julia, returning `unreachable reached`. A minimal failing example is https://github.com/JuliaReach/LazySets.jl/issues/1544.
 - worked on fix repeated-constraint removal in HPolyhedron ([#1549](https://github.com/JuliaReach/LazySets.jl/pull/1549))
-
-REVIEWED (NOT MERGED YET):
-
 - custom template directions: https://github.com/JuliaReach/LazySets.jl/pull/1293
 - faster vertices list implementation: https://github.com/JuliaReach/LazySets.jl/pull/1467
 
@@ -79,10 +78,6 @@ DISCUSSION:
 
 ### Thursday 1st
 
-PENDING REVIEW:
-
-- new algorithm for zonotope convex hull: https://github.com/JuliaReach/LazySets.jl/pull/1397 
-- . . . 
 
 REVIEWED AND MERGED:
 
@@ -104,6 +99,7 @@ DISCUSSION:
 
 ## Other issues
 
+- new algorithm for zonotope convex hull: https://github.com/JuliaReach/LazySets.jl/pull/1397 
 - add lazy Minkowski difference type: https://github.com/JuliaReach/LazySets.jl/issues/1509
 - add Parallelotope type: https://github.com/JuliaReach/LazySets.jl/issues/1014
 - disambiguation of intersection: https://github.com/JuliaReach/LazySets.jl/pull/1354
