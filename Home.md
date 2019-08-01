@@ -74,11 +74,9 @@ REVIEWED AND MERGED:
 - concrete minkowski sum: https://github.com/JuliaReach/LazySets.jl/pull/1508/
 - check for intersection of CartesianProductArray and high-dimensional Cartesian set: https://github.com/JuliaReach/LazySets.jl/pull/1458
 
-
-
 DISCUSSION:
 
-- NNets: https://github.com/mforets/escritoire/blob/master/reachability/Lazy_NNets.ipynb
+- NNets verification using LazySets: https://github.com/mforets/escritoire/blob/master/reachability/Lazy_NNets.ipynb
 
 ### Thursday 1st
 
@@ -95,7 +93,7 @@ REVIEWED AND MERGED:
 
 DISCUSSION:
 
-- Prob.
+- flowpipe confidence sets
 - refactoring of `Reachability`: outsource `reach` of "CPost" operators to new package `SetBasedRecurrences`
 
 ### Friday 2nd
