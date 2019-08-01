@@ -96,6 +96,7 @@ REVIEWED AND MERGED:
 DISCUSSION:
 
 - Prob.
+- refactoring of `Reachability`: outsource `reach` of "CPost" operators to new package `SetBasedRecurrences`
 
 ### Friday 2nd
 
