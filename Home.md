@@ -30,27 +30,26 @@ We released LazySets v1.15.0. ...
 
 ### Monday 29th
 
-- decomposition of mRPI
+DISCUSSION:
 
-DONE (REVIEWED AND MERGED):
+- decomposition of mRPI: https://nbviewer.jupyter.org/github/mforets/escritoire/blob/master/reachability/mRPI_Decomposed.ipynb
+
+REVIEWED AND MERGED:
 
 - https://github.com/JuliaReach/LazySets.jl/pull/1521
 
 ### Tuesday 30th
 
-The following PRs were reviewed and merged:
+REVIEWED AND MERGED:
 
 - Optional global tolerance setting: https://github.com/JuliaReach/LazySets.jl/pull/1510
 - Documentation improvements: https://github.com/JuliaReach/LazySets.jl/pull/1534, https://github.com/JuliaReach/LazySets.jl/pull/1541
 - Missing absorbing elements for some map types: https://github.com/JuliaReach/LazySets.jl/pull/1519
 
-We began to work on the following issues:
+DISCUSSION:
 
 - (mforets) ~~update and upload notebook with decomposed mRPI~~
 - Hausdorff distance and iterative refinement in high dimensions: https://github.com/JuliaReach/LazySets.jl/issues/1536, https://github.com/JuliaReach/LazySets.jl/issues/1537 https://github.com/JuliaReach/LazySets.jl/issues/969
-
-The notebooks:
-
 - [mRPI](https://nbviewer.jupyter.org/github/mforets/escritoire/blob/master/reachability/mRPI.ipynb)
 - [mRPI Decomposed](https://nbviewer.jupyter.org/github/mforets/escritoire/blob/master/reachability/mRPI_Decomposed.ipynb) (for an approach that uses Cartesian decomposition)
 showcase different ways to compute the minimal robust positively invariant set of an affine discrete dynamical system were updated and uploaded, using LazySets or a combination of LazySets and Polyhedra. A prototype implementation and theoretical errors bounds are included too.
