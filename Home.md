@@ -78,7 +78,7 @@ REVIEWED AND MERGED:
 
 DISCUSSION:
 
-- NNets
+- NNets: https://github.com/mforets/escritoire/blob/master/reachability/Lazy_NNets.ipynb
 
 ### Thursday 1st
 
