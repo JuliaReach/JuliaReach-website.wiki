@@ -94,7 +94,7 @@ DISCUSSION:
 
 - flowpipe confidence sets
 - refactoring of `Reachability`: outsource `reach` of "CPost" operators to new package `SetBasedRecurrences`
-- high-level discussion about the vision of the JuliaReach org
+- high-level discussion about the vision and mission of the JuliaReach org
 
 ### Friday 2nd
 
