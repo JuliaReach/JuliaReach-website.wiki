@@ -95,7 +95,6 @@ REVIEWED AND MERGED:
 
 DISCUSSION:
 
-- NNets
 - Prob.
 
 ### Friday 2nd
