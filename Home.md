@@ -89,8 +89,8 @@ PENDING REVIEW:
 
 REVIEWED AND MERGED:
 
-- fixed repeated-constraint removal in HPolyhedron ([#1549](https://github.com/JuliaReach/LazySets.jl/pull/1549)). It now uses `_rtol` defined in `comparisons.jl` (see https://github.com/JuliaReach/LazySets.jl/pull/1510)
-
+- fixed repeated-constraint removal in HPolyhedron ([#1549](https://github.com/JuliaReach/LazySets.jl/pull/1549)).  
+- use _rtol in Approximations module ([#1554](https://github.com/JuliaReach/LazySets.jl/pull/1554))
 
 
 DISCUSSION:
