@@ -59,13 +59,13 @@ We discussed about adding a function to compute the Hausdorff distance (see http
 
 ### Wednesday 31st
 
+-  Working with the tests for `AffineMap` (https://github.com/JuliaReach/LazySets.jl/pull/1360) we hit what seems to be a bug in Julia, returning `unreachable reached`. A minimal failing example is https://github.com/JuliaReach/LazySets.jl/issues/1544.
+- worked on fix repeated-constraint removal in HPolyhedron ([#1549](https://github.com/JuliaReach/LazySets.jl/pull/1549))
+
 REVIEWED (NOT MERGED YET):
 
 - custom template directions: https://github.com/JuliaReach/LazySets.jl/pull/1293
 - faster vertices list implementation: https://github.com/JuliaReach/LazySets.jl/pull/1467
-
-Working with the tests for `AffineMap` (https://github.com/JuliaReach/LazySets.jl/pull/1360) we hit what seems to be a bug in Julia, returning `unreachable reached`. A minimal failing example is https://github.com/JuliaReach/LazySets.jl/issues/1544.
-
 
 REVIEWED AND MERGED:
 
@@ -74,9 +74,7 @@ REVIEWED AND MERGED:
 - concrete minkowski sum: https://github.com/JuliaReach/LazySets.jl/pull/1508/
 - check for intersection of CartesianProductArray and high-dimensional Cartesian set: https://github.com/JuliaReach/LazySets.jl/pull/1458
 
-WORKED:
 
-- fixed repeated-constraint removal in HPolyhedron ([#1549](https://github.com/JuliaReach/LazySets.jl/pull/1549))
 
 DISCUSSION:
 
