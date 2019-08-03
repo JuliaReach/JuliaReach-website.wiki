@@ -104,7 +104,7 @@ REVIEWED AND MERGED:
 
 DISCUSSION:
 
-- set-based computation for a controlled system
+- set-based computation for a switched control system
 
 ## Other issues
 
