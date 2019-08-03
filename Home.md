@@ -93,8 +93,6 @@ DISCUSSION:
 
 ### Friday 2nd
 
-- We reached 3000+ commits in LazySets
-
 REVIEWED AND MERGED:
 
 - add features for lazy M-sums and set inclusion: 
@@ -102,12 +100,11 @@ REVIEWED AND MERGED:
     - constraints list of M-sum of hyperrectangular set: https://github.com/JuliaReach/LazySets.jl/pull/1568
     - inclusion check of a general lazy set into a polyhedral set https://github.com/JuliaReach/LazySets.jl/pull/1566
 - decided to expose the `Approximations` module when `using LazySets` https://github.com/JuliaReach/LazySets.jl/pull/1567
-- 
-
+- We reached 3000 commits in LazySets 🎉 
 
 DISCUSSION:
 
-- controlled system
+- set-based computation for a controlled system
 
 ## Other issues
 
