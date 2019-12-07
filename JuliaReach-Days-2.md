@@ -19,3 +19,4 @@
 ## Other links
 
 - [Reachability Analysis for One Dimensional Linear Parabolic Equations](http://www.taylortjohnson.com/research/tran2018adhs.pdf)
+- https://sci-hub.tw/10.1109/9.362845
