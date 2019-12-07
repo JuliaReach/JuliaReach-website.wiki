@@ -16,6 +16,6 @@
 
 - Investigate equivalence check of sets build error ([#1819](https://github.com/JuliaReach/LazySets.jl/pull/1819/))
 
-## Other
+## Other links
 
 - [Reachability Analysis for One Dimensional Linear Parabolic Equations](http://www.taylortjohnson.com/research/tran2018adhs.pdf)
