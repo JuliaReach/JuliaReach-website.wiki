@@ -11,3 +11,7 @@
 - [Daniel Freire (Universidad de la República, Uruguay)](https://github.com/dfcaporale).
 - [Sebastián Guadalupe (Universidad de la República, Uruguay)](https://github.com/sebastianguadalupe).
 - [Jorge Pérez Zerpa (Universidad de la República, Uruguay)](https://github.com/jorgepz).
+
+## Issues
+
+- Investigate equivalence check of sets build error ([#1819](https://github.com/JuliaReach/LazySets.jl/pull/1819/))
