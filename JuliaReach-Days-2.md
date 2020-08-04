@@ -17,6 +17,8 @@
 ## Topics
 
 - Stability regions
-- Investigate equivalence check of sets build error ([#1819](https://github.com/JuliaReach/LazySets.jl/pull/1819/))
-- [Reachability Analysis for One Dimensional Linear Parabolic Equations](http://www.taylortjohnson.com/research/tran2018adhs.pdf)
-- An analytical method for estimating the domain of attraction of polynomial dynamical systems
+- LazySets
+    - Equivalence check of sets ([#1819](https://github.com/JuliaReach/LazySets.jl/pull/1819/))
+- Reachability
+    - [Reachability Analysis for One Dimensional Linear Parabolic Equations](http://www.taylortjohnson.com/research/tran2018adhs.pdf)
+    - An analytical method for estimating the domain of attraction of polynomial dynamical systems
