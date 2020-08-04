@@ -14,11 +14,9 @@
 - [Sebastián Guadalupe (Universidad de la República, Uruguay)](https://github.com/sebastianguadalupe).
 - [Jorge Pérez Zerpa (Universidad de la República, Uruguay)](https://github.com/jorgepz).
 
-## Issues
+## Topics
 
+- Stability regions
 - Investigate equivalence check of sets build error ([#1819](https://github.com/JuliaReach/LazySets.jl/pull/1819/))
-
-## Other links
-
 - [Reachability Analysis for One Dimensional Linear Parabolic Equations](http://www.taylortjohnson.com/research/tran2018adhs.pdf)
 - An analytical method for estimating the domain of attraction of polynomial dynamical systems
