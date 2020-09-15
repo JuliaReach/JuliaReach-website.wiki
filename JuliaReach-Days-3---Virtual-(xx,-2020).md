@@ -1,0 +1,34 @@
+## Ideas for Tutorial talks
+
+- Introduction to LazySets (schillic)
+   - Basic set representations
+   - Working with lazy and concrete sets
+   - Application to NN verification
+
+- Advanced LazySets (schillic)
+   -  Creating new set representations
+    - The LazySets type hierarchy
+    - Commonly used design patterns
+
+- Introduction to ReachabilityAnalysis.jl (mforets)
+    - The verification problem
+    - Examples for linear, nonlinear and hybrid ODEs 
+    - Parametric reachability
+
+- Advanced ReachabilityAnalysis.jl (mforets)
+    - Exploiting problem structure: decomposition method BFFPSV18
+    - Parallel flowpipe construction with LGG09
+
+## Ideas for Research talks
+
+- What set-based integration has to offer for numerical solution of PDEs (mforets)
+    - Traditionally, set-based integration has been addressed to safety-critical systems, where the solutions should
+      exhaustively cover all possible behaviors of the continuous system. We relax this assumption and consider
+      a class of time-dependent PDEs which can be solved efficiently and accurately using set-based integration.
+      We illustrate the power of the method by showing that with a single set-based integration we cover millions
+      of corner cases if they were computing using standard methods.
+
+- Formal verification of time-triggered hybrid systems (dfcaporale)
+
+- 
+
