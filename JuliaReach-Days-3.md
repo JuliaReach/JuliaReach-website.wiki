@@ -31,4 +31,4 @@
 
 - Formal verification of time-triggered hybrid systems (schillic/dfcaporale)
 
-- Status of ARCH-COMP benchmark (mforets/lbenet)
+- Status of ARCH-COMP problem set (mforets/lbenet)
