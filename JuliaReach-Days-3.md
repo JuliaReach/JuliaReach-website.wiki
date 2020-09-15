@@ -3,7 +3,7 @@
 - Introduction to LazySets (schillic)
    - Basic set representations
    - Working with lazy and concrete sets
-   - Application to NN verification
+   - Application to neural network verification
 
 - Advanced LazySets (schillic)
    -  Creating new set representations
@@ -12,8 +12,8 @@
 
 - Introduction to ReachabilityAnalysis.jl (mforets)
     - The verification problem
-    - Examples for linear, nonlinear and hybrid ODEs 
-    - Parametric reachability
+    - User interface: reach-sets, flowpipes, and solutions
+    - Examples for linear, nonlinear, hybrid ODEs
 
 - Advanced ReachabilityAnalysis.jl (mforets)
     - Exploiting problem structure: decomposition method BFFPSV18
