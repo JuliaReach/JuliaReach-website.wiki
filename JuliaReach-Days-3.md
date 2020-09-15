@@ -16,6 +16,7 @@
     - Examples for linear, nonlinear, hybrid ODEs
 
 - Advanced ReachabilityAnalysis.jl (mforets)
+    - Adding new reachability algorithms
     - Exploiting problem structure: decomposition method BFFPSV18
     - Parallel flowpipe construction with LGG09
 
