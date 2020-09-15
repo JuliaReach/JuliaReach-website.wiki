@@ -22,14 +22,13 @@
 
 ## Ideas for Research talks
 
-- What set-based integration has to offer for numerical solution of PDEs (mforets)
+- What set-based integration has to offer for numerical solution of PDEs (mforets/jorgepz/dfcaporale)
     - Traditionally, set-based integration has been addressed to safety-critical systems, where the solutions should
       exhaustively cover all possible behaviors of the continuous system. We relax this assumption and consider
       a class of time-dependent PDEs which can be solved efficiently and accurately using set-based integration.
       We illustrate the power of the method by showing that with a single set-based integration we cover millions
       of corner cases if they were computing using standard methods.
 
-- Formal verification of time-triggered hybrid systems (dfcaporale)
+- Formal verification of time-triggered hybrid systems (schillic/dfcaporale)
 
-- 
-
+- Status of ARCH-COMP benchmark (mforets/lbenet)
