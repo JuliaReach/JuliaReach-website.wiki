@@ -64,6 +64,6 @@ Press Ctrl+C to stop
 
 - https://github.com/plotly/Dash.jl
 
-## Other website
+## Other websites
 
 - https://biojulia.net/
