@@ -67,3 +67,8 @@ Press Ctrl+C to stop
 ## Other websites
 
 - https://biojulia.net/
+
+## Crowd funding
+
+- https://opencollective.com/
+- https://triplebyte.com/
