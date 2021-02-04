@@ -54,6 +54,7 @@ Press Ctrl+C to stop
 - [Customizing fonts](https://wowchemy.com/docs/customization/#custom-theme).
     - Free web [Google Fonts](https://fonts.google.com/).
 - https://varmara.github.io/post/2019-01-15-deploying-a-hugo-based-website-on-github-user-pages/
+- https://gohugo.io/hosting-and-deployment/hosting-on-github/
 
 ## Blogging 
 
