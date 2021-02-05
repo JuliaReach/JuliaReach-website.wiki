@@ -84,7 +84,7 @@ https://wowchemy.com/docs/import/jupyter/
 - Convert notebook to Markdown
 `jupyter nbconvert Untitled.ipynb --to markdown --NbConvertApp.output_files_dir=.`
 or in the notebook use File > Download as > Markdown
-- Move the resulting files to the folder in /JuliaReach-website/content/posts/my-post
+- Move the resulting files to the folder in /JuliaReach-website/content/post/my-post
 - Use `cat notebook.md | tee -a index.md`
 - Edit metadata in `index.md`
 - Remove notebook.md
