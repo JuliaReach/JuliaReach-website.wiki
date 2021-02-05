@@ -68,6 +68,7 @@ Press Ctrl+C to stop
 
 - https://biojulia.net/
 - https://yaoquantum.org/
+- https://turing.ml/dev/
 
 ## Crowd funding
 
