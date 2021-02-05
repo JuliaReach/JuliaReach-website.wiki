@@ -67,6 +67,7 @@ Press Ctrl+C to stop
 ## Other websites
 
 - https://biojulia.net/
+- https://yaoquantum.org/
 
 ## Crowd funding
 
