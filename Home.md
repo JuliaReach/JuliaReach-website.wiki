@@ -55,8 +55,9 @@ Press Ctrl+C to stop
     - Free web [Google Fonts](https://fonts.google.com/).
 - https://varmara.github.io/post/2019-01-15-deploying-a-hugo-based-website-on-github-user-pages/
 - https://gohugo.io/hosting-and-deployment/hosting-on-github/
+- https://www.creartuavatar.com/
 
-## Blogging 
+## Blogging
 
 - https://discourse.julialang.org/t/adding-your-blog-to-juliabloggers/50128/8
 
@@ -77,7 +78,7 @@ Press Ctrl+C to stop
 
 ## Creating a post with a jupyter notebook
 
-https://wowchemy.com/docs/import/jupyter/
+- https://wowchemy.com/docs/import/jupyter/
 
 - Create a new post with hugo:
 `hugo new  --kind post post/my-post`
