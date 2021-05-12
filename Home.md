@@ -76,6 +76,12 @@ Press Ctrl+C to stop
 - https://opencollective.com/
 - https://triplebyte.com/
 
+## Images
+
+- Reducing the size of a pdf: `ghostscript -sDEVICE=pdfwrite -dCompatibilityLevel=1.4 -dPDFSETTINGS=/prepress -dNOPAUSE -dQUIET -dBATCH -sOutputFile=sdof_flowpipe_discretization_prepress.pdf sdof_flowpipe_discretization.pdf`
+
+- https://askubuntu.com/questions/113544/how-can-i-reduce-the-file-size-of-a-scanned-pdf-file
+
 ## Creating a post with a jupyter notebook
 
 - https://wowchemy.com/docs/import/jupyter/
