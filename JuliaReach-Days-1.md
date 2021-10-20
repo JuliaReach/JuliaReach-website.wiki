@@ -1,5 +1,7 @@
 # JuliaReach Days 1 - IST Austria (July 29-Aug 2, 2019)
 
+![](https://raw.githubusercontent.com/JuliaReach/JuliaReach-website/master/images/days/20190802_195624.jpg)
+
 ## Location:
 
 [Institute of Science and Technology, Austria](https://ist.ac.at/en/home/). The time zone is GMT+2.
