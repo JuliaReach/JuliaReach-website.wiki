@@ -1,3 +1,5 @@
+## JuliaReach Days 3 -- Virtual (December XXX, 2021)
+
 ## Organizers
 
 * Luca Ferranti - University of Vaasa
