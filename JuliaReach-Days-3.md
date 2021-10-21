@@ -32,7 +32,7 @@
 
 - Status of Juliareach (JSOC/GSOC ideas announced here at the end?)
 - Invited talk 1: ???
-- Session 1: reachability methods (20+5 min for talk?)
+- Session 1: reachability methods
 - Discussion panel 1: Future directions of Juliareach
 
 ### Day 2
