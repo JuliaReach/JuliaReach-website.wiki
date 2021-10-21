@@ -40,7 +40,7 @@
 - Status of Juliaintervals?
 - Invited talk 2: ???
 - Session 2: Interval methods
-- Discussion panel 3: Future directions of Juliaintervals, what to do to get IntervalArithmetic to v1.0
+- Discussion panel 2: Future directions of Juliaintervals, what to do to get IntervalArithmetic to v1.0
 
 ### Day 3
 
