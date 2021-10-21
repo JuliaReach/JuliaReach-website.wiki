@@ -74,6 +74,7 @@
   - Option 1: Status and roadmap of IntervalLinearAlgebra.jl
   - Option 2: Solving parametric interval linear systems (PILS 🍺) with IntervalLinearAlgebra.jl
 
+- something about affine arithmetic could be cool, see also [this paper](http://sro.sussex.ac.uk/id/eprint/99764/4/fninf-15-632729.pdf)
 
 ## Ideas for Tutorial talks
 
@@ -97,8 +98,9 @@
     - Exploiting problem structure: decomposition method BFFPSV18
     - Parallel flowpipe construction with LGG09
 
-- Introduction to juliaintervals ecosystem (luca/david)
-    - General IntervalArithmetic interface
+- Introduction to juliaintervals ecosystem (david and/or luca and/or luis)
+    - following are ideas, need not to have all in the talk (probably wouldn't have time anyway)
+    - General IntervalArithmetic.jl interface
     - computing the range of a function with interval methods
     - computing Roots with IntervalRootFinding.jl
     - interval optimisation (global and/or constrained, depending on the status of ICP.jl)
