@@ -97,6 +97,12 @@
     - Exploiting problem structure: decomposition method BFFPSV18
     - Parallel flowpipe construction with LGG09
 
+- Introduction to juliaintervals ecosystem (luca/david)
+    - General IntervalArithmetic interface
+    - computing the range of a function with interval methods
+    - computing Roots with IntervalRootFinding.jl
+    - interval optimisation (global and/or constrained, depending on the status of ICP.jl)
+
 ## Ideas for Research talks
 
 - What set-based integration has to offer for numerical solution of PDEs (mforets/jorgepz/dfcaporale)
