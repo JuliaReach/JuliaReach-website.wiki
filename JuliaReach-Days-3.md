@@ -61,7 +61,7 @@
   - JuMP?
   - sciml?
 - Introduce project ideas for GSOC/JSOC 2022
-  - FYI: organisations application deadline generally in February, not sure if all project ideas need to be there by then or if a few ones can be added later
+  - FYI: organisations application deadline generally in February, but don't get to have our project idea listed by then (my project idea from last year wasn't listed at all - Luca)
 
 - Hackathon?
 - Discussion panels
