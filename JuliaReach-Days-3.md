@@ -21,7 +21,7 @@
 - Icebreaker: 10 mins
 - Introductory talk: 40 mins
 - tea break 10 mins
-- Invited talk: 30 - 60 mins
+- Invited talk(s): 30 - 60 mins
 - Lunch/dinner break 30 mins
 - Session: 15+5 minutes per talk (3-4 talks?)
 - tea break (10 mins)
@@ -30,7 +30,7 @@
 
 ### Day 1
 
-- Status of Juliareach
+- Status of Juliareach (JSOC/GSOC ideas announced here at the end?)
 - Invited talk 1: ???
 - Session 1: reachability methods (20+5 min for talk?)
 - Discussion panel 1: Future directions of Juliareach
@@ -39,8 +39,8 @@
 
 - Status of Juliaintervals?
 - Invited talk 2: ???
-- Session 2: Interval methods
-- Discussion panel 2: Future directions of Juliaintervals, what to do to get IntervalArithmetic to v1.0
+- Session 2: Interval methods?
+- Discussion panel 2: Future directions of Juliaintervals, what to do to get IntervalArithmetic to v1.0?
 
 ### Day 3
 
