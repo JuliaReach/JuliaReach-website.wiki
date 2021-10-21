@@ -5,6 +5,53 @@
 * Luca Ferranti - University of Vaasa
 * Marcelo Forets - Universidad de la República
 
+## Format
+
+- online ✔️ 
+- 3 days?
+- is December too soon???
+- poll before starting to find best time zone compromise?
+
+## Proposal structure
+
+### Day structure:
+
+- length: 4-5 hours per day?
+
+- Icebreaker: 10 mins
+- Introductory talk: 40 mins
+- tea break 10 mins
+- Invited talk: 30 - 60 mins
+- Lunch/dinner break 30 mins
+- Session: 15+5 minutes per talk (3-4 talks?)
+- tea break (10 mins)
+- Discussion panel / round table (1h)
+- social time
+
+### Day 1
+
+- Status of Juliareach
+- Invited talk 1: ???
+- Session 1: reachability methods (20+5 min for talk?)
+- Discussion panel 1: Future directions of Juliareach
+
+### Day 2
+
+- Status of Juliaintervals?
+- Invited talk 2: ???
+- Session 2: Interval methods
+- Discussion panel 3: Future directions of Juliaintervals, what to do to get IntervalArithmetic to v1.0
+
+### Day 3
+
+- Status of COMP-ARCH
+- Invited talk 3: ???
+- Session 3: ???
+- Discussion panel 3: Juliaintervals + Juliareach further collaboration?
+- Final hackathon
+
+---
+
 ## Activities
 
 - Introductory talk
@@ -20,17 +67,6 @@
 - Discussion panels
   - future directions of Juliareach?
   - further JuliaIntervals JuliaReach collaboration?
-  - 
-
-## Date 
-
-- December (is it too soon?)
-
-## Format
-
-- online?
-- how many days?
-- how long per day?
 
 ## Talks idea
 
@@ -38,7 +74,6 @@
   - Option 1: Status and roadmap of IntervalLinearAlgebra.jl
   - Option 2: Solving parametric interval linear systems (PILS 🍺) with IntervalLinearAlgebra.jl
 
----
 
 ## Ideas for Tutorial talks
 
