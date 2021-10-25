@@ -9,7 +9,8 @@
 
 JuliaReach Days is an event primarily addressed to foster collaboration between
 students, researchers and practictioners of JuliaReach package ecosystem
-and related packages. 
+and related packages. In particular we invite contributors or practitioners who
+have not met the core development team.
 
 ## Format
 
