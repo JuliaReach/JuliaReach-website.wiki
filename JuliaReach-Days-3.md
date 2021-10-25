@@ -5,6 +5,12 @@
 * Luca Ferranti - University of Vaasa
 * Marcelo Forets - Universidad de la República
 
+## Aim
+
+JuliaReach Days is an event primarily addressed to foster collaboration between
+students, researchers and practictioners of JuliaReach package ecosystem
+and related packages. 
+
 ## Format
 
 - online ✔️ 
