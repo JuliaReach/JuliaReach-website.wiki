@@ -2,20 +2,18 @@
 
 ## Organizers
 
-* Luca Ferranti - University of Vaasa
 * Marcelo Forets - Universidad de la República
+* Luca Ferranti - University of Vaasa
 
 ## What is it about?
 
 JuliaReach Days aims to foster collaboration between students, researchers and practictioners of
-reachability analysis and set propagation techniques in Julia.
-
-JuliaReach package ecosystem and related packages.
+reachability analysis and set propagation techniques. We develop the JuliaReach package ecosystem
+for the Julia programming language, and collaborate on [...].
 
 ## Why is it interesting?
 
-In particular we invite contributors or practitioners who
-have not met the core development team.
+In particular we invite contributors or practitioners who have not met the core development team.
 
 ## Format
 
