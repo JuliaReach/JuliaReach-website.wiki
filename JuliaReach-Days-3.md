@@ -18,7 +18,7 @@ In particular we invite contributors or practitioners who have not met the core 
 ## How is it organized?
 
 The meetup is organized into two tracks: *Foundations* (9th December) and
-*Applications* (10th December) There is also a hackathon that will take place during the whole
+*Applications* (10th December) There is also a *Hackathon* that will take place during the whole
 JuliaReach days, until Saturday 11th December.
 
 The tracks last for 3 hours from 9hs to 12hs Atlantic time (GMT-3).
