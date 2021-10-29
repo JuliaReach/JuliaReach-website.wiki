@@ -21,19 +21,37 @@ The meetup is organized into two tracks: *Foundations* (9th December) and
 *Applications* (10th December) There is also a hackathon that will take place during the whole
 JuliaReach days, until Saturday 11th December.
 
+The tracks last for 3 hours from 9hs to 12hs Atlantic time (GMT-3).
+
 ## Foundations track
 
-|Activity|Speaker|When|
+Times in Atlantic time (GMT-3).
+
+|Activity|When|
 |----|----|----|
-||||
+|Opening|9h00 -- 9h30|
+|Contributed talks|9h30 -- 11h00|
+|IntervalArithmetic.jl: Round table|11h00 -- 12h00|
+
+Afternoon workshops:
+
+|Activity|When|
+|----|----|----|
+|JuliaReach|13h30 -- 16h00|
 
 ## Applications track
 
+Times in Atlantic time (GMT-3).
 
 |Activity|Speaker|When|
 |----|----|----|
 |Challenge session|||
 
+Afternoon workshops:
+
+|Activity|When|
+|----|----|----|
+|JuliaReach|13h30 -- 16h00|
 
 ## Hackathon
 
