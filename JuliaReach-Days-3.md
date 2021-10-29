@@ -28,7 +28,7 @@ The tracks last for 3 hours from 9hs to 12hs Atlantic time (GMT-3).
 Times in Atlantic time (GMT-3).
 
 |Activity|When|
-|----|----|----|
+|----|----|
 |Opening|9h00 -- 9h30|
 |Contributed talks|9h30 -- 11h00|
 |IntervalArithmetic.jl: Round table|11h00 -- 12h00|
@@ -43,14 +43,14 @@ Afternoon workshops:
 
 Times in Atlantic time (GMT-3).
 
-|Activity|Speaker|When|
-|----|----|----|
-|Challenge session|||
+|Activity|When|
+|----|---|
+|Challenge session||
 
 Afternoon workshops:
 
 |Activity|When|
-|----|----|----|
+|----|----|-|
 |JuliaReach|13h30 -- 16h00|
 
 ## Hackathon
