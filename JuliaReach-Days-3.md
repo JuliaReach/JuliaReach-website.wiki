@@ -1,15 +1,20 @@
-## JuliaReach Days 3 -- Virtual (December XXX, 2021)
+## JuliaReach Days 3 -- Virtual (December Dec' 9-11, 2021)
 
 ## Organizers
 
 * Luca Ferranti - University of Vaasa
 * Marcelo Forets - Universidad de la República
 
-## Aim
+## What is it about?
 
-JuliaReach Days is an event primarily addressed to foster collaboration between
-students, researchers and practictioners of JuliaReach package ecosystem
-and related packages. In particular we invite contributors or practitioners who
+JuliaReach Days aims to foster collaboration between students, researchers and practictioners of
+reachability analysis and set propagation techniques in Julia.
+
+JuliaReach package ecosystem and related packages.
+
+## Why is it interesting?
+
+In particular we invite contributors or practitioners who
 have not met the core development team.
 
 ## Format
@@ -35,7 +40,7 @@ have not met the core development team.
 - Discussion panel / round table (1h)
 - social time
 
-### Day 1
+### Day (
 
 - Status of Juliareach (JSOC/GSOC ideas announced here at the end?)
 - Invited talk 1: ???
