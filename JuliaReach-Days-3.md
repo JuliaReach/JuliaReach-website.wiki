@@ -36,7 +36,7 @@ Times in Atlantic time (GMT-3).
 Afternoon workshops:
 
 |Activity|When|
-|----|----|----|
+|----|------|
 |JuliaReach|13h30 -- 16h00|
 
 ## Applications track
@@ -50,7 +50,7 @@ Times in Atlantic time (GMT-3).
 Afternoon workshops:
 
 |Activity|When|
-|----|----|-|
+|----|----|
 |JuliaReach|13h30 -- 16h00|
 
 ## Hackathon
