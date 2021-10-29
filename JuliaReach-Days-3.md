@@ -15,9 +15,28 @@ for the Julia programming language, and collaborate on [...].
 
 In particular we invite contributors or practitioners who have not met the core development team.
 
-## *Foundations* track
+## How is it organized?
 
-## *Applications* track
+The meetup is organized into two tracks: *Foundations* (9th December) and
+*Applications* (10th December) There is also a hackathon that will take place during the whole
+JuliaReach days, until Saturday 11th December.
+
+## Foundations track
+
+|Activity|Speaker|When|
+|----|----|----|
+||||
+
+## Applications track
+
+
+|Activity|Speaker|When|
+|----|----|----|
+|Challenge session|||
+
+
+## Hackathon
+
 
 
 ---
