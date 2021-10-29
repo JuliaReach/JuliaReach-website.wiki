@@ -15,6 +15,13 @@ for the Julia programming language, and collaborate on [...].
 
 In particular we invite contributors or practitioners who have not met the core development team.
 
+## *Foundations* track
+
+## *Applications* track
+
+
+---
+
 ## Format
 
 - online ✔️ 
