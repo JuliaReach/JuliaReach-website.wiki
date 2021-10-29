@@ -37,7 +37,8 @@ Afternoon workshops:
 
 |Activity|When|
 |----|------|
-|JuliaReach|13h30 -- 16h00|
+|Introduction to JuliaIntervals ecosystem|13h30 -- 15h30|
+
 
 ## Applications track
 
@@ -45,13 +46,15 @@ Times in Atlantic time (GMT-3).
 
 |Activity|When|
 |----|---|
-|Challenge session||
+|Opening|9h00 -- 9h30|
+|Contributed talks|9h30 -- 11h00|
+|Challenge session|11h00 -- 12h00|
 
 Afternoon workshops:
 
 |Activity|When|
 |----|----|
-|JuliaReach|13h30 -- 16h00|
+|Introduction to ReachabilityAnalysis.jl|13h30 -- 15h30|
 
 ## Hackathon
 
