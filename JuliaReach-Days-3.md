@@ -31,7 +31,7 @@ Times in Atlantic time (GMT-3).
 |----|----|
 |Opening|9h00 -- 9h30|
 |Contributed talks|9h30 -- 11h00|
-|IntervalArithmetic.jl: Round table|11h00 -- 12h00|
+|Round table: IntervalArithmetic.jl|11h00 -- 12h00|
 
 Afternoon workshops:
 
