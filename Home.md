@@ -24,6 +24,10 @@ Resolving deltas: 100% (525/525), done.
 Submodule path 'public': checked out '3fd26a8ac5c496ae8fee5a95ca49dd718f4e6074'
 ```
 
+3. Check that the site builds correctly with `./hugo server`. This should serve the webpage at a local domain, e.g. `http://localhost:1313/`.
+
+4. 
+
 ---
 
 ## JuliaReach Days
