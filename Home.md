@@ -100,7 +100,9 @@ or in the notebook use File > Download as > Markdown
 
 ## Set up guide
 
-1. First we clone this repository and its submodule.
+1. Install the prerequisites which include `hugo` and `go`.
+
+2. Clone this repository and its submodule.
 
 ```bash
 $ git clone --recursive https://github.com/JuliaReach/JuliaReach-website.git
