@@ -1,33 +1,26 @@
-## Set up guide
+## Setup guide
 
-1. Install the prerequisites which include `go` and `hugo`. For `hugo`, use the binary (see releases [here](https://github.com/gohugoio/hugo/releases/)) corresponding to the *extended* version. The version number should match the one specified by `HUGO_VERSION` in the file `netlify.toml` of this repo.
+1. Install the prerequisites which include `go` and `hugo`.
+   - For `hugo`, you can use the binary (see releases [here](https://github.com/gohugoio/hugo/releases/)) corresponding to the *extended* version. The version number should match the one specified by `HUGO_VERSION` in the file `netlify.toml` of this repo.
+   - In MacOS you can also use the package manager: `brew install go`, `brew install hugo`.
 
 2. Clone this repository and its submodule.
 
 ```bash
 $ git clone --recursive https://github.com/JuliaReach/JuliaReach-website.git
-Cloning into 'JuliaReach-website'...
-remote: Enumerating objects: 870, done.
-remote: Counting objects: 100% (828/828), done.
-remote: Compressing objects: 100% (577/577), done.
-remote: Total 870 (delta 236), reused 701 (delta 169), pack-reused 42
-Receiving objects: 100% (870/870), 33.92 MiB | 2.67 MiB/s, done.
-Resolving deltas: 100% (238/238), done.
-Submodule 'public' (https://github.com/juliareach/juliareach.github.io.git) registered for path 'public'
-Cloning into '/home/mforets/Projects/JuliaReach-website/public'...
-remote: Enumerating objects: 1215, done.        
-remote: Counting objects: 100% (1215/1215), done.        
-remote: Compressing objects: 100% (626/626), done.        
-remote: Total 1215 (delta 525), reused 1145 (delta 461), pack-reused 0        
-Receiving objects: 100% (1215/1215), 17.48 MiB | 2.85 MiB/s, done.
-Resolving deltas: 100% (525/525), done.
-Submodule path 'public': checked out '3fd26a8ac5c496ae8fee5a95ca49dd718f4e6074'
 ```
 
 3. Check that the site builds correctly with `./hugo server`. This should serve the webpage at a local domain, e.g. `http://localhost:1313/`.
 
-4. 
+## Working on the website
 
+Update the webpage and when you are happy push to the remote repository:
+
+1. Do `hugo serve` to ensure that the `public` folder has the latest changes.
+2. `cd` to `public` and commit the changes to the `master` branch and push.
+3. Go back to the `JuliaReach-website` folder and commit all files, then push. Ensure that changes to `public` are also commited.
+
+After these changes, the website is served from the repository: https://github.com/juliareach/juliareach.github.io
 ---
 
 ## JuliaReach Days
