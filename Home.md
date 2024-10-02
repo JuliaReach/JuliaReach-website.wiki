@@ -21,6 +21,7 @@ Update the webpage and when you are happy push to the remote repository:
 3. Go back to the `JuliaReach-website` folder and commit all files, then push. Ensure that changes to `public` are also commited.
 
 After these changes, the website is served from the repository: https://github.com/juliareach/juliareach.github.io
+
 ---
 
 ## JuliaReach Days
